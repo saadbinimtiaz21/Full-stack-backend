@@ -1,5 +1,5 @@
 //here the app is production ready
-import { configDotenv } from "dotenv";
+import {configDotenv} from "dotenv";
 configDotenv();
 // require('dotenv').config();
 import express from "express";
